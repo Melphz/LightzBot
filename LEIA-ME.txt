@@ -1,0 +1,27 @@
+﻿LIGHTZBOT
+
+O que e: bot proprio, sem OpenKore, para SERVIDOR PARTICULAR (rAthena, versao 20211103)
+neste PC ou na rede local. Nao funciona no Ragnarok LATAM.
+
+COMO TESTAR AGORA (sem servidor)
+1. Abra LightzBot.exe.
+2. Na aba Caca, confira o mapa e os monstros.
+3. Clique em "Testar no simulador".
+O simulador e um servidor de mentira, dentro do programa. Nele so existem 3 skills:
+Golpe Fulminante (5), Lancas de Fogo (19) e Curar (28).
+
+COMO USAR NO SERVIDOR PARTICULAR
+1. Aba Conexao: endereco, porta, usuario, senha e slot do personagem.
+2. O servidor precisa estar sem PIN (pincode_enabled: no em conf/char_athena.conf).
+3. Clique em Iniciar.
+
+MACROS: a ordem vale. O bot usa a primeira macro que puder. So usa skill que o personagem tem.
+
+PASTAS
+dados   = mapas e tabelas (OpenKore; nomes de itens e mapas atualizados pelo cliente LATAM)
+perfis  = suas configuracoes (a senha nunca e salva)
+logs    = registro de cada dia
+codigo  = codigo-fonte; compilar.ps1 gera o programa de novo
+
+Teste automatico: LightzBot.exe --teste C:\pasta\resultado.txt
+Licenca: GPL v2 ou superior, porque usa dados do projeto OpenKore.
